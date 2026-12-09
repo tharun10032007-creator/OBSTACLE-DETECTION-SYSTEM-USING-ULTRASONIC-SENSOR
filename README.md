@@ -1,7 +1,3 @@
-## Name: Priyanka R
-## Reg No: 212223060213
-## Slot : 4X4-5
-
 # OBSTACLE-DETECTION-SYSTEM-USING-ULTRASONIC-SENSOR
 
 ## Aim:
